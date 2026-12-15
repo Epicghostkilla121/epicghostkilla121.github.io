@@ -162,6 +162,16 @@ footer {
     border-radius: 8px;
 }
 
+.game-card .game-logo {
+    max-width: 300px;
+    object-fit: contain;
+}
+
+.game-card .gameplay-image {
+    max-width: 800px;
+    object-fit: contain;
+}
+
 .game-info {
     position: static;
     max-height: none;
