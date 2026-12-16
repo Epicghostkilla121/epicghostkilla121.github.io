@@ -126,7 +126,7 @@ footer {
     padding: 2rem;
 }
 
-.games-container {
+.game-container {
     display: flex;
     justify-content: center;
     gap: 5px; /* Add spacing between game cards */
