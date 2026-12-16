@@ -136,7 +136,7 @@ nav a:focus-visible, a:focus-visible, button:focus-visible {
   
   p {
     line-height: 1.6;
-    overflow-wrap: anywhere:
+    overflow-wrap: anywhere;
   }
   
 }
@@ -155,4 +155,56 @@ nav a:focus-visible, a:focus-visible, button:focus-visible {
     display: none;
   }
   
+}
+
+
+/* Homepage responsive styling */
+
+@media (max-width: 600px) {
+  .homepage {
+    padding: 0 12px;
+  }
+
+  .homepage .hero {
+    padding: 45px 10px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-buttons a {
+    width: 100%;
+  }
+
+  .featured-content {
+    padding: 20px;
+  }
+
+  .featured-art {
+    max-height: 300px;
+    object-fit: contain;
+  }
+
+  .home-games-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-game-card img {
+    max-width: 180px;
+  }
+
+  .homepage .home-devlogs,
+  .homepage .home-about {
+    padding: 30px 20px;
+  }
 }
